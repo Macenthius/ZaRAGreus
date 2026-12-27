@@ -59,7 +59,8 @@ Ollama runs a local server at `http://localhost:11434` (override with the `OLLAM
 
 **Windows PowerShell**
 ```powershell
-cd rust-book-rag
+git clone https://github.com/Macenthius/ZaRAGreus.git
+cd ZaRAGreus
 py -3.12 -m venv .venv          # or: python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -67,7 +68,8 @@ pip install -r requirements.txt
 
 **bash (Linux / macOS / Git Bash)**
 ```bash
-cd rust-book-rag
+git clone https://github.com/Macenthius/ZaRAGreus.git
+cd ZaRAGreus
 python3 -m venv .venv
 source .venv/bin/activate        # Git Bash on Windows: source .venv/Scripts/activate
 pip install -r requirements.txt
@@ -240,6 +242,7 @@ laziness, and q18 describes only the error conversion performed by `?`.
 - Add the Rust Reference and standard-library docs as extra corpora.
 
 ## Credits and licence
+- Project code: MIT licence, see [LICENSE](LICENSE). The Rust Book text in `data/raw/` keeps its own licence (below).
 - *The Rust Programming Language* by Steve Klabnik, Carol Nichols and Chris Krycho, with contributions from the
   Rust Community, MIT OR Apache-2.0. See [NOTICE.md](NOTICE.md).
 - Embedding model: BAAI bge-small-en-v1.5 (MIT). LLM: Qwen2.5 (Apache-2.0) served by Ollama.
